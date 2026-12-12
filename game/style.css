@@ -1,0 +1,35 @@
+/* Lumen Vault page shell: the whole game is drawn on one canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, #17384a 0%, #0a1626 55%, #050b16 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+}
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  max-height: calc(100vh - 20px);
+  aspect-ratio: 1280 / 800;
+  display: block;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 1px rgba(240, 199, 94, .25);
+  touch-action: none;
+  cursor: pointer;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
